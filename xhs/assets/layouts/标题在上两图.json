@@ -1,0 +1,9 @@
+{
+ "desc": "按用户参考图复刻：顶部两行大标题 + 短点缀线，下面两张等宽大图上下排",
+ "elements": [
+  {"type": "text", "text": "$title", "xy": [621, 92], "size": 84, "max_w": 1120},
+  {"type": "text", "text": "$sub", "xy": [621, 192], "size": 84, "max_w": 1120},
+  {"type": "slide", "slot": 1, "box": [48, 268, 1146], "radius": 16},
+  {"type": "slide", "slot": 2, "box": [48, 942, 1146], "radius": 16}
+ ]
+}

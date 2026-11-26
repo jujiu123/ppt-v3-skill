@@ -1,0 +1,9 @@
+{
+ "desc": "按用户参考图复刻（被导师表扬的答辩PPT 展示页）：顶部同款色带 + 反白大标题，下面两张大图上下排；和「色带标题八图」配套用",
+ "elements": [
+  {"type": "rect", "box": [0, 0, 1242, 198], "fill": "@text"},
+  {"type": "text", "text": "$title", "xy": [621, 99], "size": 112, "max_w": 1150, "color": "@bg"},
+  {"type": "slide", "slot": 1, "box": [46, 260, 1150], "radius": 4},
+  {"type": "slide", "slot": 2, "box": [46, 960, 1150], "radius": 4}
+ ]
+}

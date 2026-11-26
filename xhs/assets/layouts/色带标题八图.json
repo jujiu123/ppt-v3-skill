@@ -1,0 +1,15 @@
+{
+ "desc": "按用户参考图复刻（被导师表扬的答辩PPT 首图）：顶部满宽深色色带 + 一行反白大标题，下面 2 列 × 4 行等大 PPT；色带取 @text、标题取 @bg，跟随每份 PPT 配色",
+ "elements": [
+  {"type": "rect", "box": [0, 0, 1242, 198], "fill": "@text"},
+  {"type": "text", "text": "$title", "xy": [621, 99], "size": 112, "max_w": 1150, "color": "@bg"},
+  {"type": "slide", "slot": 1, "box": [41, 256, 560], "radius": 4},
+  {"type": "slide", "slot": 2, "box": [641, 256, 560], "radius": 4},
+  {"type": "slide", "slot": 3, "box": [41, 605, 560], "radius": 4},
+  {"type": "slide", "slot": 4, "box": [641, 605, 560], "radius": 4},
+  {"type": "slide", "slot": 5, "box": [41, 954, 560], "radius": 4},
+  {"type": "slide", "slot": 6, "box": [641, 954, 560], "radius": 4},
+  {"type": "slide", "slot": 7, "box": [41, 1303, 560], "radius": 4},
+  {"type": "slide", "slot": 8, "box": [641, 1303, 560], "radius": 4}
+ ]
+}
